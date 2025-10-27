@@ -2,7 +2,7 @@
 export default async function () {
   const instance = "https://optimizincdemo3.service-now.com";
   const username = "admin";
-  const password = "wL9QYnV*Y$#6v2";
+  const password = "";
 
   // Encode credentials for Basic Auth
   const encodedAuth = btoa(`${username}:${password}`);
