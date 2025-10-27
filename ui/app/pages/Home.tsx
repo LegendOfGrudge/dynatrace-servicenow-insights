@@ -21,41 +21,39 @@ export const Home = () => {
         style={{ paddingBottom: 32 }}
       ></img>
 
-      <Heading>Welcome To Your Dynatrace App</Heading>
+      <Heading>Welcome To ServiceNow Insights</Heading>
       <Paragraph>
-        Edit <Strong>ui/app/pages/Home.tsx</Strong> and save to reload the app.
+        Here you can explore incidents, problems, and changes.
       </Paragraph>
       <Paragraph>
-        For more information and help on app development, check out the
+        For more information, check out the
         following:
       </Paragraph>
 
       <Flex gap={48} paddingTop={64} flexFlow="wrap">
         <Card
-          href="/data"
+          href="/incidents"
           inAppLink
           imgSrc={
-            theme === "light" ? "./assets/data.png" : "./assets/data_dark.png"
+            theme === "light" ? "./assets/warning.png" : "./assets/warning_dark.png"
           }
-          name="Explore data"
+          name="Incidents"
         />
         <Card
-          href="https://dt-url.net/developers"
+          href="/"
+          inAppLink
           imgSrc={
-            theme === "light"
-              ? "./assets/devportal.png"
-              : "./assets/devportal_dark.png"
+            theme === "light" ? "./assets/problem.png" : "./assets/problem_dark.png"
           }
-          name="Dynatrace Developer"
+          name="Problems"
         />
         <Card
-          href="https://dt-url.net/devcommunity"
+          href="/"
+          inAppLink
           imgSrc={
-            theme === "light"
-              ? "./assets/community.png"
-              : "./assets/community_dark.png"
+            theme === "light" ? "./assets/change.png" : "./assets/change_dark.png"
           }
-          name="Developer Community"
+          name="Changes"
         />
       </Flex>
     </Flex>
