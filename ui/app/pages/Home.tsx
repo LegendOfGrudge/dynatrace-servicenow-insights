@@ -40,7 +40,7 @@ export const Home = () => {
           name="Incidents"
         />
         <Card
-          href="/"
+          href="/problems"
           inAppLink
           imgSrc={
             theme === "light" ? "./assets/problem.png" : "./assets/problem_dark.png"

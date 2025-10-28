@@ -3,6 +3,7 @@ import { Link, Route, Routes } from 'react-router-dom';
 import { AppHeader, Page } from '@dynatrace/strato-components-preview/layouts';
 import { Home } from './pages/Home';
 import { Incidents } from './pages/Incidents';
+import { Problems } from './pages/Problems';
 
 export const App = () => {
   return (
@@ -14,6 +15,9 @@ export const App = () => {
             <AppHeader.NavItem as={Link} to="/incidents">
               Incidents
             </AppHeader.NavItem>
+            <AppHeader.NavItem as={Link} to="/problems">
+              Problems
+            </AppHeader.NavItem>
           </AppHeader.NavItems>
         </AppHeader>
       </Page.Header>
@@ -21,6 +25,7 @@ export const App = () => {
         <Routes>
           <Route path="/" element={<Home />} />
           <Route path="/incidents" element={<Incidents />} />
+          <Route path="/problems" element={<Problems />} />
         </Routes>
       </Page.Main>
     </Page>
