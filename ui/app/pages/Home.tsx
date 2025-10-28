@@ -5,7 +5,6 @@ import { Flex } from "@dynatrace/strato-components/layouts";
 import {
   Heading,
   Paragraph,
-  Strong,
 } from "@dynatrace/strato-components/typography";
 import { Card } from "../components/Card";
 
@@ -48,7 +47,7 @@ export const Home = () => {
           name="Problems"
         />
         <Card
-          href="/"
+          href="/changes"
           inAppLink
           imgSrc={
             theme === "light" ? "./assets/change.png" : "./assets/change_dark.png"

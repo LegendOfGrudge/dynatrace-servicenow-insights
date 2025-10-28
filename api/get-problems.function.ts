@@ -21,25 +21,22 @@ const stateMap = {
     state: 'New'
   },
   '102': {
-    state: 'In Progress'
+    state: 'Assess'
   },
   '103': {
-    state: 'On Hold'
+    state: 'Root Cause Analysis'
   },
   '104': {
-    state: 'Awaiting User Info'
+    state: 'Fix In Progress'
   },
   '105': {
-    state: 'Awaiting Evidence'
-  },
-  '106': {
     state: 'Resolved'
   },
-  '107': {
+  '106': {
     state: 'Closed'
   },
-  '108': {
-    state: 'Canceled'
+  '107': {
+    state: 'Cancelled'
   }
 }
 

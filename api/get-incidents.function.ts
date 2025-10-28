@@ -43,7 +43,7 @@ const stateMap = {
     state: 'Closed'
   },
   '8': {
-    state: 'Canceled'
+    state: 'Cancelled'
   }
 }
 
