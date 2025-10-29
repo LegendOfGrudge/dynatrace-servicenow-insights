@@ -1,3 +1,5 @@
+import { CredentialsDetailsUsernamePasswordResponseElement, credentialVaultClient } from "@dynatrace-sdk/client-classic-environment-v2";
+
 const statusMap = {
   '1': {
     priority: 'Critical'
@@ -40,10 +42,29 @@ const stateMap = {
   }
 }
 
+async function getApiCredentialsFromVault(credentialId) {
+  try {
+    const apiCredentials = await credentialVaultClient.getCredentialsDetails({
+      id: credentialId,
+    }) as CredentialsDetailsUsernamePasswordResponseElement;
+
+    if (apiCredentials) {
+      return apiCredentials;
+    } else {
+      throw new Error("API not found in credential details.");
+    }
+  } catch (error) {
+    console.error("Error retrieving API from credential vault:", error);
+    throw error;
+  }
+}
+
 export default async function () {
+  const apiCredentials = await getApiCredentialsFromVault("CREDENTIALS_VAULT-DE85B93EFFAAF898");
+
   const instance = "https://optimizincdemo3.service-now.com";
-  const username = "admin";
-  const password = "";
+  const username = apiCredentials.username;
+  const password = apiCredentials.password;
 
   const encodedAuth = btoa(`${username}:${password}`);
 
